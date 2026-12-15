@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | Maniilaq Association</title>
+  <meta name="description" content="Request a dental or clinic appointment at Maniilaq Health Center in Kotzebue." />
+  <meta name="theme-color" content="#00ada2" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/output.css" />
+</head>
+<body class="overflow-x-hidden">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[200] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+  <div id="scroll-progress" class="fixed inset-x-0 top-0 z-[90] h-1 origin-left scale-x-0 bg-gradient-to-r from-brand to-sky"></div>
+
+  <header id="site-header" class="fixed inset-x-0 top-0 z-50 transition-transform duration-500">
+    <div class="hidden bg-ink text-xs text-white/70 lg:block">
+      <div class="container-x flex h-10 items-center justify-between">
+        <p class="flex items-center gap-2"><span class="size-1.5 animate-pulse rounded-full bg-lime"></span><em class="not-italic text-white/90">sayakturuat iñuich, piḷḷuataġaqtut nunaaqqiñi</em> — healthy people, thriving communities</p>
+        <div class="flex items-center gap-6">
+          <a href="https://www.maniilaq.org/health-services/patient-services/" class="transition hover:text-white">For Patients</a>
+          <a href="https://www.maniilaq.org/calendar/" class="transition hover:text-white">Calendar</a>
+          <a href="https://www.maniilaq.org/careers/" class="transition hover:text-white">Careers</a>
+          <span class="h-4 w-px bg-white/20"></span>
+          <div class="flex items-center gap-3"><a href="https://www.linkedin.com/company/maniilaq-association" target="_blank" rel="noopener" aria-label="LinkedIn" class="transition hover:text-brand"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path fill="currentColor" stroke="none" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/></svg></a><a href="https://www.instagram.com/maniilaq.association/" target="_blank" rel="noopener" aria-label="Instagram" class="transition hover:text-brand"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a><a href="https://www.facebook.com/ManiilaqAssociation" target="_blank" rel="noopener" aria-label="Facebook" class="transition hover:text-brand"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path fill="currentColor" stroke="none" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a><a href="https://www.youtube.com/@maniilaqassociation" target="_blank" rel="noopener" aria-label="YouTube" class="transition hover:text-brand"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path fill="currentColor" stroke="none" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+    <div class="container-x pt-3">
+      <nav class="flex items-center justify-between gap-4 rounded-full border border-white bg-white/85 py-2 pr-2 pl-5 shadow-soft backdrop-blur-xl transition-shadow duration-500" aria-label="Main">
+        <a href="index.html" class="flex shrink-0 items-center" aria-label="Maniilaq Association home">
+          <img src="assets/images/logo.png" alt="Maniilaq Association" width="160" height="45" class="h-9 w-auto md:h-10" />
+        </a>
+        <div class="hidden items-center gap-1 lg:flex"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="news.html" class="nav-link">News</a><a href="contact.html" class="nav-link">Contact</a></div>
+        <div class="flex items-center gap-2">
+          <a href="tel:+19074427777" class="hidden items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-cream xl:flex">
+            <span class="relative grid size-8 place-items-center rounded-full bg-brand-50 text-brand"><span class="absolute inset-0 animate-pulse-ring rounded-full bg-brand/30"></span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            907.442.7777
+          </a>
+          <a href="appointment.html" class="btn btn-primary hidden !py-3 sm:inline-flex">Book Appointment<span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+          <button id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="grid size-11 place-items-center rounded-full bg-ink text-white lg:hidden">
+            <span class="flex w-5 flex-col gap-1.5"><span class="mb-line block h-0.5 w-full rounded bg-current transition duration-300"></span><span class="mb-line block h-0.5 w-full rounded bg-current transition duration-300"></span></span>
+          </button>
+        </div>
+      </nav>
+      <div id="mobile-menu" class="pointer-events-none mt-3 -translate-y-4 rounded-4xl bg-white p-6 opacity-0 shadow-lift transition duration-500 lg:hidden">
+        <a href="index.html" class="flex items-center justify-between border-b border-line/60 py-4 text-2xl font-semibold ">Home<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="about.html" class="flex items-center justify-between border-b border-line/60 py-4 text-2xl font-semibold ">About<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="services.html" class="flex items-center justify-between border-b border-line/60 py-4 text-2xl font-semibold ">Services<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="news.html" class="flex items-center justify-between border-b border-line/60 py-4 text-2xl font-semibold ">News<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="contact.html" class="flex items-center justify-between border-b border-line/60 py-4 text-2xl font-semibold ">Contact<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <div class="mt-6 grid gap-3">
+          <a href="appointment.html" class="btn btn-primary ">Book Appointment<span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+          <a href="tel:+19074427777" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 907.442.7777</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero" data-glow style="background-image:radial-gradient(600px circle at var(--gx,70%) var(--gy,40%), rgb(0 173 162 / .22), transparent 60%)">
+      <div class="pointer-events-none absolute inset-0"><img src="assets/images/dental.webp" alt="" class="size-full object-cover opacity-25" /><div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40"></div></div>
+      <div class="pointer-events-none absolute inset-0 grain"></div>
+      <div class="pointer-events-none absolute -right-24 -bottom-24 size-96 animate-blob bg-brand/30 blur-3xl"></div>
+      <div class="container-x relative">
+        <nav class="reveal mb-8 flex items-center gap-2 text-sm text-white/60" aria-label="Breadcrumb"><a href="index.html" class="hover:text-white">Home</a><span>/</span><span class="text-white">Book Appointment</span></nav>
+        <p class="eyebrow eyebrow-dark reveal mb-6">Book appointment</p>
+        <h1 class="split-words max-w-4xl text-5xl leading-[1.02] font-extrabold md:text-7xl">Schedule your visit in just a few minutes.</h1>
+        <p class="reveal mt-6 max-w-2xl text-lg text-white/70" style="--d:300ms">Request a dental or clinic appointment online — choose your department, date, day and time, and we’ll call you to confirm.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container-x grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)]">
+        <aside class="space-y-8 lg:sticky lg:top-36 lg:self-start">
+          <div>
+            <p class="eyebrow reveal mb-5">How it works</p>
+            <ul class="space-y-6"><li class="reveal flex gap-4" style="--d:0ms"><span class="icon-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><p class="font-semibold">Pick your date &amp; day</p><p class="mt-1 text-sm leading-relaxed text-muted">Choose from the next 14 days or any weekday up to 4 months ahead — the day is shown automatically.</p></div></li><li class="reveal flex gap-4" style="--d:90ms"><span class="icon-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><p class="font-semibold">Choose a time</p><p class="mt-1 text-sm leading-relaxed text-muted">Select a preferred time slot between 9:00 am and 4:00 pm.</p></div></li><li class="reveal flex gap-4" style="--d:180ms"><span class="icon-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><p class="font-semibold">We call to confirm</p><p class="mt-1 text-sm leading-relaxed text-muted">Our team will call you back to confirm your appointment.</p></div></li><li class="reveal flex gap-4" style="--d:270ms"><span class="icon-tile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><p class="font-semibold">Private &amp; secure</p><p class="mt-1 text-sm leading-relaxed text-muted">Only share what’s needed. Don’t include detailed medical information.</p></div></li></ul>
+          </div>
+          <div class="reveal overflow-hidden rounded-[2rem] bg-ink text-white">
+            <div class="img-zoom aspect-[16/9]"><img src="assets/images/dental.webp" alt="Maniilaq Dental" class="size-full object-cover opacity-80" loading="lazy" /></div>
+            <div class="p-6">
+              <p class="text-sm text-white/60">Prefer to call?</p>
+              <a href="tel:+19074427325" class="mt-1 block text-2xl font-bold hover:text-brand">Dental · 907-442-7325</a>
+              <a href="tel:+19074427777" class="mt-1 block font-semibold text-white/80 hover:text-white">Appointment Desk · 907.442.7777</a>
+            </div>
+          </div>
+        </aside>
+        <div class="reveal min-w-0">
+          <form data-appointment novalidate class="card !rounded-4xl !p-6 md:!p-10">
+            <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <h3 class="text-2xl font-bold md:text-3xl">Request an Appointment</h3>
+                <p class="mt-1 text-sm text-muted">Pick a date — the day fills in automatically.</p>
+              </div>
+              <span class="chip !bg-brand-50 !text-brand-700"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Mon–Fri · 9 am – 4 pm</span>
+            </div>
+            <div class="grid gap-5 md:grid-cols-2">
+              <div><label class="field-label" for="f-name-a">Full name *</label><input id="f-name-a" name="name" class="field" placeholder="Your full name" autocomplete="name" required /></div>
+              <div><label class="field-label" for="f-phone-a">Phone *</label><input id="f-phone-a" name="phone" type="tel" class="field" placeholder="907-000-0000" autocomplete="tel" required /></div>
+              <div><label class="field-label" for="f-email-a">Email</label><input id="f-email-a" name="email" type="email" class="field" placeholder="you@example.com" autocomplete="email" /></div>
+              <div><label class="field-label" for="f-comm-a">Community</label><select id="f-comm-a" name="community" class="field"><option>Kotzebue</option><option>Ambler</option><option>Buckland</option><option>Deering</option><option>Kiana</option><option>Kivalina</option><option>Kobuk</option><option>Noatak</option><option>Noorvik</option><option>Point Hope</option><option>Selawik</option><option>Shungnak</option><option>Other</option></select></div>
+              <div><label class="field-label" for="f-dept-a">Department *</label><select id="f-dept-a" name="department" class="field" required><option selected>Dental</option><option>Outpatient Services</option><option>Diabetes Program</option><option>Radiology</option><option>Physical Therapy</option><option>Iriliqivik Eye Clinic</option><option>Audiology</option><option>Cancer Program</option><option>Women's Health</option></select></div>
+              <div><label class="field-label" for="f-type-a">Visit type</label><select id="f-type-a" name="visit_type" class="field"><option>Returning patient</option><option>New patient</option><option>Follow-up</option></select></div>
+            </div>
+
+            <div class="mt-8 rounded-3xl bg-cream/70 p-5 md:p-6">
+              <div class="mb-4 flex items-center justify-between gap-3">
+                <p class="flex items-center gap-2 font-semibold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-brand"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Choose your day</p>
+                <span class="text-xs text-muted">Next 14 days · swipe →</span>
+              </div>
+              <div data-day-strip class="-mx-1 flex gap-2 overflow-x-auto px-1 pb-2 [scrollbar-width:thin]"></div>
+              <div class="mt-5 grid gap-5 sm:grid-cols-2">
+                <div><label class="field-label" for="f-date-a">Date *</label><input id="f-date-a" name="date" type="date" class="field !bg-white" required /></div>
+                <div><label class="field-label" for="f-day-a">Day</label><input id="f-day-a" name="day" class="field !bg-white font-semibold text-brand-700" placeholder="Auto from date" readonly tabindex="-1" /></div>
+              </div>
+              <p data-date-note class="mt-3 min-h-5 text-sm font-medium" aria-live="polite"></p>
+              <p class="field-label mt-4">Preferred time *</p>
+              <div data-times class="flex flex-wrap gap-2"></div>
+              <input type="hidden" name="time" />
+            </div>
+
+            <div class="mt-6"><label class="field-label" for="f-notes-a">Reason for visit</label><textarea id="f-notes-a" name="notes" rows="3" class="field resize-none" placeholder="e.g. cleaning, tooth pain, check-up…"></textarea></div>
+
+            <div class="mt-6 flex items-start gap-3 rounded-2xl border border-dashed border-brand/40 bg-brand-50/60 p-4 text-sm">
+              <span class="mt-0.5 text-brand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></span>
+              <p data-summary class="text-ink/80" aria-live="polite"></p>
+            </div>
+
+            <div class="mt-8 flex flex-col-reverse items-start justify-between gap-5 sm:flex-row sm:items-center">
+              <p class="max-w-sm text-xs text-muted">This is a request — our team will call to confirm. For emergencies call <a href="tel:911" class="font-semibold text-alert">911</a>.</p>
+              <button type="submit" class="btn btn-primary w-full sm:w-auto">Request Appointment<span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></button>
+            </div>
+          </form></div>
+      </div>
+    </section>
+
+    
+    <section class="section">
+      <div class="container-x grid gap-14 lg:grid-cols-[1fr_1.4fr]">
+        <div class="lg:sticky lg:top-36 lg:self-start">
+          <div class="flex max-w-3xl flex-col ">
+          <p class="eyebrow  reveal mb-5">FAQ</p>
+          <h2 class="split-words h-section">Still have questions?</h2>
+          <p class="reveal lead mt-5 " style="--d:200ms">Quick answers about appointments, dental care and getting help. Can’t find what you need? Call us — we’re happy to help.</p>
+        </div>
+          <div class="reveal mt-8 flex items-center gap-4 rounded-3xl bg-white p-5 shadow-soft" style="--d:300ms">
+            <span class="relative grid size-12 place-items-center rounded-full bg-brand text-white"><span class="absolute inset-0 animate-pulse-ring rounded-full bg-brand/40"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><p class="text-sm text-muted">Appointment Desk</p><a href="tel:+19074427777" class="text-xl font-bold hover:text-brand">907.442.7777</a></div>
+          </div>
+        </div>
+        <div data-faq class="space-y-4">
+            <details class="faq-item reveal" style="--d:0ms" open>
+              <summary>How do I schedule a dental appointment?<span class="faq-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="faq-body"><div class="overflow-hidden"><p class="pb-6 leading-relaxed text-muted">Call Maniilaq Dental at <a class='font-semibold text-brand' href='tel:+19074427325'>907-442-7325</a> or send a request with our online appointment form. Our team will call you back to confirm the day and time.</p></div></div>
+            </details>
+            <details class="faq-item reveal" style="--d:70ms">
+              <summary>How often should I get a dental exam and cleaning?<span class="faq-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="faq-body"><div class="overflow-hidden"><p class="pb-6 leading-relaxed text-muted">We recommend dental exams and cleanings twice a year. Regular visits help catch problems early and keep your whole family's smiles healthy.</p></div></div>
+            </details>
+            <details class="faq-item reveal" style="--d:140ms">
+              <summary>What dental services are available?<span class="faq-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="faq-body"><div class="overflow-hidden"><p class="pb-6 leading-relaxed text-muted">Maniilaq Dental offers a full line of services, including exams and cleanings, endodontics (root canals), oral surgery, prosthodontics (crowns, bridges and dentures) and pediatric dental care.</p></div></div>
+            </details>
+            <details class="faq-item reveal" style="--d:210ms">
+              <summary>When can I book outpatient appointments?<span class="faq-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="faq-body"><div class="overflow-hidden"><p class="pb-6 leading-relaxed text-muted">Outpatient appointments are available Monday through Friday from 9 am to 4 pm, excluding national holidays. Call the Appointment Desk at <a class='font-semibold text-brand' href='tel:+19074427777'>907.442.7777</a>.</p></div></div>
+            </details>
+            <details class="faq-item reveal" style="--d:280ms">
+              <summary>What should I do in an emergency?<span class="faq-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="faq-body"><div class="overflow-hidden"><p class="pb-6 leading-relaxed text-muted">Call <b>911</b> or your local village health clinic right away. Our Emergency Room in Kotzebue is open 24 hours a day, 7 days a week.</p></div></div>
+            </details>
+            <details class="faq-item reveal" style="--d:350ms">
+              <summary>Who do I contact with a concern about my care?<span class="faq-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 5v14M5 12h14"/></svg></span></summary>
+              <div class="faq-body"><div class="overflow-hidden"><p class="pb-6 leading-relaxed text-muted">Our Patient Advocacy team is here to help: call <a class='font-semibold text-brand' href='tel:+19074427156'>907.442.7156</a> or email <a class='font-semibold text-brand' href='mailto:patient.advocacy@maniilaq.org'>patient.advocacy@maniilaq.org</a>.</p></div></div>
+            </details></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="relative mt-10 overflow-hidden rounded-t-[2.5rem] bg-ink text-white">
+    <div class="pointer-events-none absolute inset-0 grain opacity-60"></div>
+    <div class="pointer-events-none absolute -top-40 -right-40 size-[30rem] animate-blob bg-brand/20 blur-3xl"></div>
+    <div class="relative h-14 w-full bg-[url('../assets/images/parka-trim.webp')] bg-[length:auto_100%] bg-repeat-x opacity-90" role="img" aria-label="Traditional parka trim pattern"></div>
+    <div class="container-x relative">
+      <div class="grid gap-10 border-b border-white/10 py-16 md:grid-cols-[1.2fr_1fr] md:items-end">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-dark mb-6">Your health, our community</p>
+          <h2 class="text-4xl font-bold leading-tight md:text-6xl">Ready to book your <span class="text-gradient">next visit?</span></h2>
+        </div>
+        <div class="reveal flex flex-wrap gap-3 md:justify-end" style="--d:150ms">
+          <a href="appointment.html" class="btn btn-primary ">Book Appointment<span class="arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></a>
+          <a href="tel:+19074427325" class="btn btn-outline-light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M7 3c-2.5 0-4 2-4 4.5 0 2 .8 3.5 1.5 5 .7 1.6.9 3.5 1.3 5.5.4 2 1 3 2 3s1.6-1.3 2-3.5c.3-1.5.8-2.5 2.2-2.5s1.9 1 2.2 2.5c.4 2.2 1 3.5 2 3.5s1.6-1 2-3c.4-2 .6-3.9 1.3-5.5.7-1.5 1.5-3 1.5-5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg> Dental 907-442-7325</a>
+        </div>
+      </div>
+      <div class="grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+        <div>
+          <img src="assets/images/logo-light.png" alt="Maniilaq Association" width="220" height="62" class="h-14 w-auto" loading="lazy" />
+          <p class="mt-6 max-w-xs text-[15px] leading-relaxed text-white/60">A non-profit, tribally operated organization providing health, social and tribal services to the rural Arctic communities of Northwest Alaska.</p>
+          <div class="mt-6 flex gap-2"><a href="https://www.linkedin.com/company/maniilaq-association" target="_blank" rel="noopener" aria-label="LinkedIn" class="grid size-10 place-items-center rounded-full border border-white/15 transition duration-300 hover:-translate-y-1 hover:border-brand hover:bg-brand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path fill="currentColor" stroke="none" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/></svg></a><a href="https://www.instagram.com/maniilaq.association/" target="_blank" rel="noopener" aria-label="Instagram" class="grid size-10 place-items-center rounded-full border border-white/15 transition duration-300 hover:-translate-y-1 hover:border-brand hover:bg-brand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a><a href="https://www.facebook.com/ManiilaqAssociation" target="_blank" rel="noopener" aria-label="Facebook" class="grid size-10 place-items-center rounded-full border border-white/15 transition duration-300 hover:-translate-y-1 hover:border-brand hover:bg-brand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path fill="currentColor" stroke="none" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a><a href="https://www.youtube.com/@maniilaqassociation" target="_blank" rel="noopener" aria-label="YouTube" class="grid size-10 place-items-center rounded-full border border-white/15 transition duration-300 hover:-translate-y-1 hover:border-brand hover:bg-brand"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path fill="currentColor" stroke="none" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a></div>
+        </div>
+        <div><h4 class="mb-5 text-sm font-semibold uppercase tracking-widest text-white/40">Explore</h4><ul class="space-y-3 text-[15px]"><li><a href="index.html" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Home</a></li><li><a href="about.html" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>About</a></li><li><a href="services.html" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Services</a></li><li><a href="news.html" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>News</a></li><li><a href="contact.html" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Contact</a></li><li><a href="appointment.html" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Book Appointment</a></li></ul></div>
+        <div><h4 class="mb-5 text-sm font-semibold uppercase tracking-widest text-white/40">Quick Links</h4><ul class="space-y-3 text-[15px]"><li><a href="https://apps.para-hcfs.com/PTT/FinalLinks/Maniilaq_Association.aspx" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Price Transparency</a></li><li><a href="https://maniilaq.b-cdn.net/wp-content/uploads/HIS-Notice-of-Privacy-Practices-17621_2.pdf" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Notice of Privacy Practices</a></li><li><a href="https://maniilaq.b-cdn.net/wp-content/uploads/Maniilaq_Notice_of_Nondiscrimination.pdf" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Notice of Nondiscrimination</a></li><li><a href="https://www.maniilaq.org/tship-medicaid/" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>T-SHIP Medicaid</a></li><li><a href="https://www.vscyberhosting3.com/maniilaq/Careers.aspx?type=CAREERSMAIN" class="group inline-flex items-center gap-1.5 text-white/75 transition hover:text-white"><span class="h-px w-0 bg-brand transition-all duration-300 group-hover:w-3"></span>Job Openings</a></li></ul></div>
+        <div>
+          <h4 class="mb-5 text-sm font-semibold uppercase tracking-widest text-white/40">Maniilaq Health Center</h4>
+          <ul class="space-y-4 text-[15px] text-white/75">
+            <li class="flex gap-3"><span class="mt-0.5 text-brand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>436 5th Avenue, P.O. Box 43<br />Kotzebue, AK 99752</li>
+            <li class="flex gap-3"><span class="mt-0.5 text-brand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><a href="tel:+19074423321" class="hover:text-white">907.442.3321</a><br /><span class="text-white/50">Toll-free</span> <a href="tel:+18004313321" class="hover:text-white">1.800.431.3321</a></span></li>
+            <li class="flex gap-3"><span class="mt-0.5 text-brand"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></span><a href="mailto:patient.advocacy@maniilaq.org" class="break-all hover:text-white">patient.advocacy@maniilaq.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="flex flex-col items-center justify-between gap-4 border-t border-white/10 py-8 text-sm text-white/50 md:flex-row">
+        <p>© <span data-year>2026</span> Maniilaq Association. All rights reserved.</p>
+        <div class="flex flex-wrap justify-center gap-6">
+          <a href="https://www.maniilaq.org/privacy-policy/" class="hover:text-white">Website Privacy Policy</a>
+          <a href="https://www.maniilaq.org/cookie-policy/" class="hover:text-white">Cookie Policy</a>
+          <a href="https://mail.maniilaq.org/" class="hover:text-white">Employee Email</a>
+          <a href="https://tundranet.maniilaq.org/" class="hover:text-white">Tundranet</a>
+        </div>
+      </div>
+    </div>
+    <div aria-hidden="true" class="pointer-events-none relative -mb-[0.18em] select-none text-center font-display text-[17vw] leading-none font-extrabold tracking-tighter text-white/[0.04]">MANIILAQ</div>
+  </footer>
+  <a id="to-top" href="#main" aria-label="Back to top" class="pointer-events-none fixed right-5 bottom-5 z-40 grid size-12 place-items-center rounded-full bg-brand text-white opacity-0 shadow-glow transition duration-500 hover:-translate-y-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="m18 15-6-6-6 6"/></svg></a>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
